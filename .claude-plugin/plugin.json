@@ -1,0 +1,10 @@
+{
+  "name": "pm-skills-pack",
+  "version": "0.1.0",
+  "description": "Fifteen MIT product-management skills, PRD to release notes, with a calculator for every number.",
+  "author": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "homepage": "https://github.com/NHTanvir/pm-skills-pack",
+  "repository": "https://github.com/NHTanvir/pm-skills-pack",
+  "license": "MIT",
+  "keywords": ["product-management", "prd", "user-stories", "prioritization", "ab-testing", "saas-metrics"]
+}
