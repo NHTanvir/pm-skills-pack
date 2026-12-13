@@ -1,0 +1,12 @@
+{
+  "name": "pm-skills-pack",
+  "owner": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "plugins": [
+    {
+      "name": "pm-skills-pack",
+      "source": "./",
+      "description": "Fifteen MIT product-management skills, PRD to release notes, with a calculator for every number.",
+      "version": "0.1.0"
+    }
+  ]
+}
