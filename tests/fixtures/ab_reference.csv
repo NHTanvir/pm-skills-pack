@@ -1,0 +1,3 @@
+baseline,mde,alpha,power,per_arm,source
+0.10,0.05,0.05,0.8,686,Fleiss two-proportion formula without continuity correction (textbook value)
+0.10,0.02,0.05,0.8,3841,same formula with z values 1.959964 and 0.841621
